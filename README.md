@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Ichlasul Amal Al Ulil Haq, mahasiswa Sains Data Universitas Sebelas Maret. Latar: jaringan 257 subbidang ilmu yang mengutip paper AI" width="100%">
+<a href="https://ichlasulamalalulilhaq.github.io/Portfolio/#jaringan"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.svg"><img src="assets/banner-3d.webp" alt="Ichlasul Amal Al Ulil Haq, mahasiswa Sains Data Universitas Sebelas Maret. Jaringan 3D 257 subbidang ilmu yang mengutip paper AI, klik untuk versi interaktif" width="100%"></picture></a>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-6A5AE0?style=for-the-badge)](https://ichlasulamalalulilhaq.github.io/Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ichlasul-amal-al-ulil-haq-8ab159288/)
@@ -21,7 +21,7 @@ Halo! Saya tertarik pada machine learning dan NLP, serta cara menyajikan hasil a
 <a href="https://github.com/ichlasulamalalulilhaq/Portfolio"><img src="assets/kartu-portfolio.svg" alt="Website Portfolio dengan Next.js dan Three.js" width="378"></a>
 <a href="https://github.com/ichlasulamalalulilhaq/Natural-Language-Processing"><img src="assets/kartu-nlp.svg" alt="Website materi Natural Language Processing" width="378"></a>
 
-**[Coba dashboard paper AI](https://dashboard-medsos-paper.streamlit.app/)** · **[Kunjungi situs portfolio](https://ichlasulamalalulilhaq.github.io/Portfolio/)**
+**[Putar jaringan 3D](https://ichlasulamalalulilhaq.github.io/Portfolio/#jaringan)** · **[Coba dashboard paper AI](https://dashboard-medsos-paper.streamlit.app/)** · **[Kunjungi situs portfolio](https://ichlasulamalalulilhaq.github.io/Portfolio/)**
 
 </div>
 
