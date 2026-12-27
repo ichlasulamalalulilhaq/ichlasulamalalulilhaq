@@ -1,34 +1,58 @@
-<div align="center">
+<a href="https://ichlasulamalalulilhaq.github.io/Portfolio/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-diam.webp"><img src="assets/banner-meja.webp" alt="Ichlasul Amal Al Ulil Haq, mahasiswa Sains Data Universitas Sebelas Maret" width="100%"></picture></a>
 
-<a href="https://ichlasulamalalulilhaq.github.io/Portfolio/#jaringan"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.svg"><img src="assets/banner-3d.webp" alt="Ichlasul Amal Al Ulil Haq, mahasiswa Sains Data Universitas Sebelas Maret. Jaringan 3D 257 subbidang ilmu yang mengutip paper AI, klik untuk versi interaktif" width="100%"></picture></a>
+Saya mengolah data menjadi model machine learning, lalu membuatnya mudah dipakai lewat aplikasi web.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-6A5AE0?style=for-the-badge)](https://ichlasulamalalulilhaq.github.io/Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ichlasul-amal-al-ulil-haq-8ab159288/)
-[![Email](https://img.shields.io/badge/Email-D9483B?style=for-the-badge)](mailto:ichlasridho44@gmail.com)
+**[Portfolio](https://ichlasulamalalulilhaq.github.io/Portfolio/)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/ichlasul-amal-al-ulil-haq-8ab159288/)** &nbsp;&nbsp; **[Email](mailto:ichlasridho44@gmail.com)**
 
-</div>
+## Proyek
 
-Halo! Saya tertarik pada machine learning dan NLP, serta cara menyajikan hasil analisis lewat aplikasi yang mudah dipakai. Jaringan di banner berasal dari penelitian kelompok saya: setiap titik adalah satu subbidang ilmu yang mengutip paper AI.
+<a href="https://github.com/ichlasulamalalulilhaq/paper-artificial-intelligence-paling-berpengaruh-lintas-bidang-akademik"><img src="assets/proyek-paper.webp" alt="Diagram batang 3D di atas lembar paper" width="49%" align="left"></a>
 
-## Proyek pilihan
+### [Paper AI Paling Berpengaruh Lintas Bidang](https://github.com/ichlasulamalalulilhaq/paper-artificial-intelligence-paling-berpengaruh-lintas-bidang-akademik)
 
-<div align="center">
+Analisis jaringan sitasi 236.045 paper dari 100 jurnal AI untuk mengukur pengaruhnya di luar bidang AI.
 
-<a href="https://github.com/ichlasulamalalulilhaq/paper-artificial-intelligence-paling-berpengaruh-lintas-bidang-akademik"><img src="assets/kartu-paper.svg" alt="Paper AI Paling Berpengaruh Lintas Bidang Akademik: 236.045 paper, 5,58 juta relasi sitasi, 257 subbidang pengutip" width="762"></a>
+Python, LightGBM, Streamlit, D3.js
 
-<a href="https://github.com/ichlasulamalalulilhaq/SPK"><img src="assets/kartu-spk.svg" alt="SPK Prioritisasi Kredit Mikro: prediksi gagal bayar, AHP, dan TOPSIS" width="378"></a>
-<a href="https://github.com/ichlasulamalalulilhaq/tomato-disease-detection-yolov8"><img src="assets/kartu-tomat.svg" alt="Deteksi Penyakit Tomat dengan YOLOv8, mAP50 0,79" width="378"></a>
-<a href="https://github.com/ichlasulamalalulilhaq/Portfolio"><img src="assets/kartu-portfolio.svg" alt="Website Portfolio dengan Next.js dan Three.js" width="378"></a>
-<a href="https://github.com/ichlasulamalalulilhaq/Natural-Language-Processing"><img src="assets/kartu-nlp.svg" alt="Website materi Natural Language Processing" width="378"></a>
+[Buka dashboard](https://dashboard-medsos-paper.streamlit.app/)
 
-**[Putar jaringan 3D](https://ichlasulamalalulilhaq.github.io/Portfolio/#jaringan)** · **[Coba dashboard paper AI](https://dashboard-medsos-paper.streamlit.app/)** · **[Kunjungi situs portfolio](https://ichlasulamalalulilhaq.github.io/Portfolio/)**
+<br clear="all">
 
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ichlasulamalalulilhaq/SPK"><img src="assets/proyek-spk.webp" alt="Timbangan 3D berisi koin dan rumah" width="100%"></a>
+<h3><a href="https://github.com/ichlasulamalalulilhaq/SPK">SPK Prioritisasi Kredit Mikro</a></h3>
+Memeringkat pemohon kredit koperasi dengan prediksi gagal bayar, AHP, dan TOPSIS.<br><br>
+Python, Scikit-learn, Streamlit
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ichlasulamalalulilhaq/tomato-disease-detection-yolov8"><img src="assets/proyek-tomat.webp" alt="Tanaman tomat 3D dengan kotak deteksi" width="100%"></a>
+<h3><a href="https://github.com/ichlasulamalalulilhaq/tomato-disease-detection-yolov8">Deteksi Penyakit Tomat</a></h3>
+Mengenali lima gangguan tanaman tomat dari gambar, dengan mAP50 0,79.<br><br>
+Python, PyTorch, YOLOv8
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ichlasulamalalulilhaq/Portfolio"><img src="assets/proyek-portfolio.webp" alt="Meja kerja 3D" width="100%"></a>
+<h3><a href="https://github.com/ichlasulamalalulilhaq/Portfolio">Website Portfolio</a></h3>
+Situs pribadi dengan meja kerja 3D sebagai navigasinya.<br><br>
+Next.js, TypeScript, Three.js
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ichlasulamalalulilhaq/Natural-Language-Processing"><img src="assets/proyek-nlp.webp" alt="Balon percakapan 3D" width="100%"></a>
+<h3><a href="https://github.com/ichlasulamalalulilhaq/Natural-Language-Processing">Materi NLP</a></h3>
+Website materi kuliah Natural Language Processing.<br><br>
+React, Vite
+</td>
+</tr>
+</table>
 
 ## Teknologi
 
-| Bidang | Yang saya pakai |
-|---|---|
-| **Data & AI** | Python, Pandas, Scikit-learn, PyTorch, YOLOv8, SQL |
-| **Web** | TypeScript, React, Next.js, Node.js, Tailwind CSS, Streamlit |
-| **Alat** | Git, Linux, Microsoft Azure |
+**Data dan AI:** Python, Pandas, Scikit-learn, PyTorch, YOLOv8, SQL
+
+**Web:** TypeScript, React, Next.js, Three.js, Node.js, Tailwind CSS, Streamlit
+
+**Alat:** Git, Linux, Microsoft Azure
