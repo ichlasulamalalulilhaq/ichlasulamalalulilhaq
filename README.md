@@ -41,10 +41,10 @@ Situs pribadi dengan meja kerja 3D sebagai navigasinya.<br><br>
 Next.js, TypeScript, Three.js
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/ichlasulamalalulilhaq/Natural-Language-Processing"><img src="assets/proyek-nlp.webp" alt="Balon percakapan 3D" width="100%"></a>
-<h3><a href="https://github.com/ichlasulamalalulilhaq/Natural-Language-Processing">Materi NLP</a></h3>
-Website materi kuliah Natural Language Processing.<br><br>
-React, Vite
+<a href="https://github.com/UnScoot/UnScoot"><img src="assets/proyek-unscoot.webp" alt="Skuter pengantar 3D" width="100%"></a>
+<h3><a href="https://github.com/UnScoot/UnScoot">UnScoot</a></h3>
+Aplikasi antar jemput, pesan makanan, dan kirim barang untuk mahasiswa UNS di Solo.<br><br>
+React Native, Expo, Supabase
 </td>
 </tr>
 </table>
