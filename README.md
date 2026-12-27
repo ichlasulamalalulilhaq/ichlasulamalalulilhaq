@@ -14,12 +14,12 @@ Halo! Saya tertarik pada machine learning dan NLP, serta cara menyajikan hasil a
 
 <div align="center">
 
-<a href="https://github.com/ichlasulamalalulilhaq/paper-artificial-intelligence-paling-berpengaruh-lintas-bidang-akademik"><img src="assets/kartu-paper.svg" alt="Paper AI Paling Berpengaruh Lintas Bidang Akademik: 236.045 paper, 5,58 juta relasi sitasi, 257 subbidang pengutip" width="812"></a>
+<a href="https://github.com/ichlasulamalalulilhaq/paper-artificial-intelligence-paling-berpengaruh-lintas-bidang-akademik"><img src="assets/kartu-paper.svg" alt="Paper AI Paling Berpengaruh Lintas Bidang Akademik: 236.045 paper, 5,58 juta relasi sitasi, 257 subbidang pengutip" width="762"></a>
 
-<a href="https://github.com/ichlasulamalalulilhaq/SPK"><img src="assets/kartu-spk.svg" alt="SPK Prioritisasi Kredit Mikro: prediksi gagal bayar, AHP, dan TOPSIS" width="400"></a>
-<a href="https://github.com/ichlasulamalalulilhaq/tomato-disease-detection-yolov8"><img src="assets/kartu-tomat.svg" alt="Deteksi Penyakit Tomat dengan YOLOv8, mAP50 0,79" width="400"></a>
-<a href="https://github.com/ichlasulamalalulilhaq/Portfolio"><img src="assets/kartu-portfolio.svg" alt="Website Portfolio dengan Next.js dan Three.js" width="400"></a>
-<a href="https://github.com/ichlasulamalalulilhaq/Natural-Language-Processing"><img src="assets/kartu-nlp.svg" alt="Website materi Natural Language Processing" width="400"></a>
+<a href="https://github.com/ichlasulamalalulilhaq/SPK"><img src="assets/kartu-spk.svg" alt="SPK Prioritisasi Kredit Mikro: prediksi gagal bayar, AHP, dan TOPSIS" width="378"></a>
+<a href="https://github.com/ichlasulamalalulilhaq/tomato-disease-detection-yolov8"><img src="assets/kartu-tomat.svg" alt="Deteksi Penyakit Tomat dengan YOLOv8, mAP50 0,79" width="378"></a>
+<a href="https://github.com/ichlasulamalalulilhaq/Portfolio"><img src="assets/kartu-portfolio.svg" alt="Website Portfolio dengan Next.js dan Three.js" width="378"></a>
+<a href="https://github.com/ichlasulamalalulilhaq/Natural-Language-Processing"><img src="assets/kartu-nlp.svg" alt="Website materi Natural Language Processing" width="378"></a>
 
 **[Coba dashboard paper AI](https://dashboard-medsos-paper.streamlit.app/)** · **[Kunjungi situs portfolio](https://ichlasulamalalulilhaq.github.io/Portfolio/)**
 
